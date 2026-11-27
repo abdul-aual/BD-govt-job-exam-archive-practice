@@ -278,13 +278,16 @@ const $ = id => document.getElementById(id);
    3. HELPERS
    ========================================================= */
 
+// function formatDate(dateString) {
+//     if (!dateString || !String(dateString).trim()) return "Date not specified";
+//     const date = new Date(dateString + "T12:00:00");
+//     if (isNaN(date.getTime())) return "Date not specified";
+//     return date.toLocaleDateString("en-GB", { day: "2-digit", month: "long", year: "numeric" });
+// }
 function formatDate(dateString) {
     if (!dateString || !String(dateString).trim()) return "Date not specified";
-    const date = new Date(dateString + "T12:00:00");
-    if (isNaN(date.getTime())) return "Date not specified";
-    return date.toLocaleDateString("en-GB", { day: "2-digit", month: "long", year: "numeric" });
+    return String(dateString).trim();
 }
-
 function escapeHTML(value) {
     return String(value).replace(/[&<>"']/g, c => ({
         "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
