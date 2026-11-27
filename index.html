@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f7fb">
+<title>ExamPrep - BCS & Government Job</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#3157d5;--primary-dark:#2445b5;--primary-light:#edf1ff;--bg:#f5f7fb;--surface:#fff;--text:#172033;--muted:#778197;--border:#e7eaf1;--green:#15965b;--green-bg:#e9f8f0;--red:#dc4545;--red-bg:#fff0f0;--orange:#e99a28;--shadow:0 5px 25px rgba(25,42,80,.055);--radius:16px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans','Noto Sans Bengali',sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+button{font:inherit}
+button:focus-visible{outline:3px solid rgba(49,87,213,.3);outline-offset:3px}
+.container{width:min(1120px,calc(100% - 40px));margin:auto}
+.hidden{display:none!important}
+.header{height:72px;background:var(--surface);border-bottom:1px solid var(--border);display:flex;align-items:center}
+.navbar{display:flex;justify-content:space-between;align-items:center;width:100%}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;letter-spacing:-.7px}
+.logo-icon{height:38px;width:38px;background:var(--primary);color:#fff;display:grid;place-items:center;border-radius:11px;font-size:19px}
+.logo span{color:var(--primary)}
+.nav-label{color:var(--muted);font-size:13px;font-weight:600}
+.home-section{padding:55px 0 70px}
+.hero{background:linear-gradient(115deg,#1d347e,#3157d5 75%,#5375e9);border-radius:22px;padding:43px;color:#fff;margin-bottom:42px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;width:230px;height:230px;border:35px solid rgba(255,255,255,.07);border-radius:50%;right:-55px;top:-100px}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.15);padding:7px 13px;border-radius:30px;font-size:12px;font-weight:700;margin-bottom:17px}
+.hero h1{font-size:clamp(27px,4vw,39px);letter-spacing:-1.2px;margin-bottom:12px}
+.hero p{color:#dce4ff;font-size:14px;line-height:1.8;max-width:550px}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:22px}
+.section-heading h2{font-size:23px;letter-spacing:-.5px}
+.exam-count{background:var(--primary-light);color:var(--primary);padding:7px 13px;border-radius:30px;font-size:12px;font-weight:700}
+.exam-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.exam-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);transition:.25s ease;cursor:pointer}
+.exam-card:hover{transform:translateY(-5px);border-color:#b9c7fa;box-shadow:0 12px 30px rgba(49,87,213,.1)}
+.exam-icon{width:45px;height:45px;background:var(--primary-light);color:var(--primary);border-radius:12px;display:grid;place-items:center;font-size:21px;margin-bottom:18px}
+.exam-card h3{font-size:18px;line-height:1.5;margin-bottom:7px}
+.exam-date{font-size:13px;color:var(--muted);margin-bottom:22px}
+.exam-meta{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;border-top:1px solid var(--border);padding-top:17px;margin-bottom:20px}
+.meta-item small{display:block;color:var(--muted);font-size:11px;margin-bottom:5px}
+.meta-item strong{font-size:14px}
+.start-btn{width:100%;background:var(--primary);color:#fff;border:none;border-radius:10px;padding:12px;font-size:13px;font-weight:700;cursor:pointer;transition:.2s}
+.start-btn:hover{background:var(--primary-dark)}
+.state-box{grid-column:1/-1;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:36px 24px;text-align:center;color:var(--muted);font-size:14px;line-height:1.8}
+.state-box strong{display:block;color:var(--text);font-size:16px;margin-bottom:6px}
+.state-box code{background:var(--primary-light);color:var(--primary-dark);padding:2px 7px;border-radius:6px;font-size:13px}
+.file-pick{display:inline-block;margin-top:16px;background:var(--primary);color:#fff;padding:11px 20px;border-radius:10px;font-size:13px;font-weight:700;cursor:pointer}
+.file-pick:hover{background:var(--primary-dark)}
+.file-pick input{display:none}
+.exam-topbar{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 3px 15px rgba(0,0,0,.035)}
+.exam-nav{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:15px;padding-top:10px;padding-bottom:10px}
+.exam-title{font-size:16px;font-weight:800;margin-bottom:5px}
+.exam-rules{font-size:11px;color:var(--muted)}
+.timer-box{background:#fff5e9;border:1px solid #f7e3c9;padding:9px 15px;border-radius:11px;min-width:100px;text-align:center}
+.timer-box small{display:block;font-size:9px;color:#a36a1e;font-weight:700;margin-bottom:3px;letter-spacing:1px}
+.timer{font-size:21px;font-weight:800;color:#b66a12;font-variant-numeric:tabular-nums}
+.timer.warning{color:var(--red);animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.5}}
+.exam-section{padding:30px 0 60px}
+.exam-progress-card{background:#fff;border:1px solid var(--border);border-radius:13px;padding:17px 20px;margin-bottom:20px}
+.progress-info{display:flex;justify-content:space-between;font-size:12px;font-weight:700;margin-bottom:12px}
+.progress-info span:last-child{color:var(--primary)}
+.progress-track{height:7px;background:#edf0f5;border-radius:20px;overflow:hidden}
+.progress-fill{width:0;height:100%;background:var(--primary);border-radius:20px;transition:width .3s}
+.question-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:23px;margin-bottom:16px;box-shadow:var(--shadow)}
+.question-header{display:flex;justify-content:space-between;gap:10px;margin-bottom:15px}
+.question-number{font-size:12px;font-weight:800;color:var(--primary);background:var(--primary-light);padding:6px 10px;border-radius:7px}
+.question-text{font-size:15px;font-weight:600;line-height:1.85;margin-bottom:18px}
+.options-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.option-btn{display:flex;align-items:center;text-align:left;gap:12px;width:100%;padding:12px 14px;background:#fff;border:1px solid var(--border);border-radius:10px;color:var(--text);cursor:pointer;font-size:13px;line-height:1.6;transition:.2s}
+.option-btn:not(:disabled):hover{border-color:var(--primary);background:#f8f9ff}
+.option-letter{flex-shrink:0;width:27px;height:27px;border-radius:7px;background:#f0f2f7;display:grid;place-items:center;font-size:11px;font-weight:800;color:#69758c}
+.option-btn.selected{background:var(--primary-light);border:1.5px solid var(--primary);color:var(--primary-dark);font-weight:700}
+.option-btn.selected .option-letter{background:var(--primary);color:#fff}
+.option-btn:disabled{cursor:not-allowed}
+.submit-area{background:#fff;border:1px solid var(--border);border-radius:13px;padding:20px;display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:25px}
+.submit-info{color:var(--muted);font-size:12px;line-height:1.7}
+.submit-btn{background:var(--primary);color:#fff;border:none;border-radius:10px;padding:13px 23px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.submit-btn:hover{background:var(--primary-dark)}
+.result-section{padding:30px 0 65px}
+.reload-warning{display:flex;align-items:flex-start;gap:10px;background:#fff8e9;border:1px solid #f2dfb8;color:#8b641e;padding:11px 15px;border-radius:9px;font-size:11px;line-height:1.7;margin-bottom:17px}
+.warning-icon{font-size:15px;flex-shrink:0}
+.result-card{background:linear-gradient(125deg,#192d69,#3157d5);color:#fff;padding:28px;border-radius:19px;margin-bottom:27px;box-shadow:0 12px 35px rgba(35,65,155,.18)}
+.result-heading{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;margin-bottom:25px}
+.result-heading h2{font-size:22px;margin-bottom:7px}
+.result-heading p{color:#d1dcff;font-size:12px}
+.result-status{background:rgba(255,255,255,.15);padding:8px 12px;border-radius:20px;font-size:10px;font-weight:700;white-space:nowrap}
+.result-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.result-stat{border:1px solid rgba(255,255,255,.19);background:rgba(255,255,255,.1);border-radius:12px;padding:16px 10px;color:#fff;text-align:left;cursor:pointer;transition:.2s;min-width:0}
+.result-stat:hover,.result-stat.active{background:rgba(255,255,255,.24);border-color:#fff}
+.result-stat small{display:block;color:#d5dfff;font-size:10px;margin-bottom:9px;white-space:nowrap}
+.result-stat strong{font-size:27px;display:block;line-height:1.2}
+.result-stat.mark-stat{cursor:default;background:rgba(255,255,255,.2)}
+.result-stat.mark-stat strong{color:#ffe39b}
+.result-stat.mark-stat:hover{border-color:rgba(255,255,255,.19)}
+.review-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px;gap:12px}
+.review-heading h2{font-size:19px}
+.filter-label{color:var(--primary);background:var(--primary-light);padding:6px 11px;border-radius:20px;font-size:11px;font-weight:700}
+.review-filters{display:flex;flex-wrap:wrap;gap:12px;margin:15px 0 20px}
+.review-checkbox{display:inline-flex;align-items:center;gap:9px;padding:11px 15px;background:#fff;border:1px solid var(--border);border-radius:9px;cursor:pointer;font-size:12px;font-weight:600;transition:.2s}
+.review-checkbox:hover{border-color:var(--primary)}
+.review-checkbox input{accent-color:var(--primary);width:16px;height:16px;cursor:pointer}
+.result-filter-note{color:var(--muted);font-size:12px;margin:15px 0}
+.review-card{background:#fff;border:1px solid var(--border);border-radius:13px;padding:21px;margin-bottom:14px;box-shadow:var(--shadow)}
+.review-question{font-size:14px;line-height:1.8;font-weight:700;margin-bottom:16px}
+.review-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.review-option{padding:11px;border:1px solid var(--border);border-radius:9px;font-size:12px;line-height:1.6;display:flex;gap:9px;align-items:center}
+.review-option.correct-answer{background:var(--green-bg);border-color:#9ddcba;color:#087843;font-weight:700}
+.review-option.wrong-answer{background:var(--red-bg);border-color:#f3b5b5;color:#bd2929;font-weight:700}
+.review-option.correct-answer .option-letter{background:var(--green);color:#fff}
+.review-option.wrong-answer .option-letter{background:var(--red);color:#fff}
+.answer-status{font-size:11px;margin-top:14px;font-weight:700}
+.question-header .answer-status{margin-top:0}
+.answer-status.correct{color:var(--green)}
+.answer-status.incorrect{color:var(--red)}
+.answer-status.skipped{color:var(--orange)}
+.empty-state{background:#fff;border:1px solid var(--border);padding:40px 20px;text-align:center;border-radius:13px;color:var(--muted);font-size:13px}
+.back-home-btn{display:block;margin:30px auto 0;background:var(--primary);color:#fff;border:none;padding:14px 28px;border-radius:10px;font-size:13px;font-weight:700;cursor:pointer}
+.back-home-btn:hover{background:var(--primary-dark)}
+.footer{text-align:center;padding:25px 10px;color:var(--muted);font-size:11px;border-top:1px solid var(--border)}
+@media(max-width:650px){
+.container{width:calc(100% - 26px)}
+.header{height:62px}.logo{font-size:19px}.nav-label{font-size:10px}
+.home-section{padding-top:25px}
+.hero{padding:28px 23px;border-radius:16px;margin-bottom:30px}.hero h1{font-size:27px}
+.exam-grid{grid-template-columns:1fr;gap:14px}.exam-card{padding:20px}
+.exam-nav{min-height:68px}.exam-title{font-size:13px;max-width:220px}.exam-rules{font-size:9px;line-height:1.6}
+.timer-box{min-width:83px;padding:8px 10px}.timer{font-size:18px}
+.exam-section{padding-top:20px}
+.question-card{padding:17px}.question-text{font-size:14px}
+.options-list,.review-options{grid-template-columns:1fr}
+.option-btn{padding:11px}
+.submit-area{flex-direction:column;align-items:stretch}.submit-btn{width:100%}
+.result-card{padding:20px 14px}.result-heading h2{font-size:18px}.result-heading p{line-height:1.6}.result-status{font-size:9px}
+.result-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.result-stat:last-child{grid-column:span 2}.result-stat strong{font-size:23px}
+.review-card{padding:16px}.review-heading h2{font-size:16px}
+.review-filters{flex-direction:column}.review-checkbox{width:100%}
+}
+@media print{
+body{background:#fff}
+.header,.exam-topbar,.footer,.back-home-btn,.result-filter-note,.review-filters{display:none!important}
+.container{width:100%}.result-section{padding:0}
+.result-card{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.review-card{break-inside:avoid;box-shadow:none}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <div class="logo"><div class="logo-icon">✓</div>Exam<span>Prep</span></div>
+        <div class="nav-label">BCS & Government Job Preparation</div>
+    </div>
+</header>
+
+<main id="homePage" class="home-section">
+    <div class="container">
+        <section class="hero">
+            <div class="hero-tag">YOUR EXAM PRACTICE PLATFORM</div>
+            <h1>Practice. Prepare. Perform.</h1>
+            <p>Prepare for BCS and Government Job examinations with real exam-style MCQ practice. Test your knowledge, manage your time and analyze your performance.</p>
+        </section>
+        <div class="section-heading">
+            <h2>Available Examinations</h2>
+            <span class="exam-count" id="examCount">0 Exams</span>
+        </div>
+        <div class="exam-grid" id="examGrid"></div>
+    </div>
+</main>
+
+<section id="examPage" class="hidden">
+    <div class="exam-topbar">
+        <div class="container exam-nav">
+            <div>
+                <div class="exam-title" id="examTitle"></div>
+                <div class="exam-rules" id="examRules"></div>
+            </div>
+            <div class="timer-box">
+                <small>TIME REMAINING</small>
+                <div class="timer" id="timer">00:00</div>
+            </div>
+        </div>
+    </div>
+    <div class="container exam-section">
+        <div class="exam-progress-card">
+            <div class="progress-info">
+                <span>EXAM PROGRESS</span>
+                <span id="progressText">0 / 0 Answered</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        </div>
+        <div id="questionsContainer"></div>
+        <div class="submit-area">
+            <div class="submit-info" id="submitInfo">Selected answers cannot be changed. Review your answers before submitting.</div>
+            <button class="submit-btn" onclick="submitExam(false)">Submit Exam →</button>
+        </div>
+    </div>
+</section>
+
+<section id="resultPage" class="hidden">
+    <div class="container result-section">
+        <div class="reload-warning">
+            <span class="warning-icon">ⓘ</span>
+            <span><strong>Important:</strong> Your exam result is temporary. Reloading or leaving this page will permanently reset your result. We do not store your results anywhere.</span>
+        </div>
+        <div class="result-card">
+            <div class="result-heading">
+                <div>
+                    <h2 id="resultExamName">Exam Result</h2>
+                    <p id="resultExamDate"></p>
+                </div>
+                <span class="result-status" id="resultStatus">EXAM COMPLETED</span>
+            </div>
+            <div class="result-grid">
+                <button class="result-stat active" data-filter="all" onclick="filterResults('all')"><small>Total MCQ</small><strong id="totalStat">0</strong></button>
+                <button class="result-stat" data-filter="correct" onclick="filterResults('correct')"><small>Correct</small><strong id="correctStat">0</strong></button>
+                <button class="result-stat" data-filter="incorrect" onclick="filterResults('incorrect')"><small>Incorrect</small><strong id="incorrectStat">0</strong></button>
+                <button class="result-stat" data-filter="skipped" onclick="filterResults('skipped')"><small>Skipped</small><strong id="skippedStat">0</strong></button>
+                <div class="result-stat mark-stat"><small>Total Mark</small><strong id="markStat">0</strong></div>
+            </div>
+        </div>
+        <div class="review-heading">
+            <h2>Question Review</h2>
+            <span class="filter-label" id="filterLabel">ALL QUESTIONS</span>
+        </div>
+        <div class="review-filters">
+            <label class="review-checkbox"><input type="checkbox" id="wrongFilter" onchange="filterReview()"><span>Incorrect Questions</span></label>
+            <label class="review-checkbox"><input type="checkbox" id="skippedFilter" onchange="filterReview()"><span>Skipped Questions</span></label>
+        </div>
+        <p class="result-filter-note">Select the checkboxes to filter incorrect or skipped questions. You can select both together.</p>
+        <div id="reviewContainer"></div>
+        <button class="back-home-btn" onclick="backToHome()">← Back to Home</button>
+    </div>
+</section>
+
+<footer class="footer">ExamPrep &copy; 2026 | BCS & Government Job Preparation</footer>
+
+<script>
+/* =========================================================
+   1. EXAM FILE
+   ---------------------------------------------------------
+   Exams are loaded from an external file placed next to
+   index.html. Change the name below if you want
+   (e.g. "script.js" or "abc.json").
+
+   In that file, write exams in this format, separated by commas:
+
+   { title: "...", date: "2026-12-15", durationMinutes: 60,
+     positiveMark: 1, negativeMark: 0.5,
+     questions: [ { question: "...", options: ["A","B","C","D"], answer: 1 } ] },
+   { ...next exam... }
+
+   answer: 0 = A, 1 = B, 2 = C, 3 = D
+   ========================================================= */
+
+const EXAMS_FILE = "exams.json";
+
+let examDatabase = [];
+
+/* =========================================================
+   2. APPLICATION STATE
+   ========================================================= */
+
+let currentExam = null;
+let userAnswers = [];
+let endTime = 0;
+let timerInterval = null;
+let submitted = false;
+let finalResult = null;
+
+const optionLetters = ["A", "B", "C", "D"];
+const $ = id => document.getElementById(id);
+
+/* =========================================================
+   3. HELPERS
+   ========================================================= */
+
+function formatDate(dateString) {
+    if (!dateString || !String(dateString).trim()) return "Date not specified";
+    const date = new Date(dateString + "T12:00:00");
+    if (isNaN(date.getTime())) return "Date not specified";
+    return date.toLocaleDateString("en-GB", { day: "2-digit", month: "long", year: "numeric" });
+}
+
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, c => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    })[c]);
+}
+
+function formatMark(value) {
+    return Number(value.toFixed(2)).toString();
+}
+
+/* =========================================================
+   4. LOAD EXAMS FROM FILE
+   Accepts objects separated by commas (as in your format),
+   or a normal [ ... ] array / strict JSON.
+   ========================================================= */
+
+function parseExams(text) {
+    text = text.replace(/^\uFEFF/, "").trim();
+    if (!text) return [];
+
+    let parsed = new Function('"use strict"; return [' + text + "\n];")();
+    parsed = parsed.flat();
+
+    const valid = [];
+
+    parsed.forEach((exam, i) => {
+        const label = `Exam #${i + 1}`;
+
+        if (!exam || typeof exam.title !== "string" || !Array.isArray(exam.questions) || !exam.questions.length) {
+            console.warn(`${label} skipped: needs a title and a non-empty questions array.`);
+            return;
+        }
+
+        const questions = exam.questions.filter((q, n) => {
+            const ok = q && typeof q.question === "string" &&
+                Array.isArray(q.options) && q.options.length === 4 &&
+                Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3;
+            if (!ok) console.warn(`${label} (${exam.title}): question ${n + 1} skipped. Need text, 4 options and answer 0-3.`);
+            return ok;
+        });
+
+        if (!questions.length) return;
+
+        valid.push({
+            title: exam.title,
+            date: exam.date || "",
+            durationMinutes: Number(exam.durationMinutes) > 0 ? Number(exam.durationMinutes) : 60,
+            positiveMark: Number.isFinite(Number(exam.positiveMark)) ? Number(exam.positiveMark) : 1,
+            negativeMark: Number.isFinite(Number(exam.negativeMark)) ? Number(exam.negativeMark) : 0,
+            questions
+        });
+    });
+
+    return valid;
+}
+
+function showGridMessage(title, html, withPicker) {
+    $("examCount").textContent = "0 Exams";
+    $("examGrid").innerHTML = `
+        <div class="state-box">
+            <strong>${title}</strong>
+            ${html}
+            ${withPicker ? `<label class="file-pick">Choose exam file<input type="file" id="examFileInput" accept=".json,.js,.txt"></label>` : ""}
+        </div>`;
+
+    if (withPicker) {
+        $("examFileInput").addEventListener("change", e => {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = () => applyExamText(reader.result);
+            reader.readAsText(file, "UTF-8");
+        });
+    }
+}
+
+function applyExamText(text) {
+    try {
+        examDatabase = parseExams(text);
+    } catch (err) {
+        console.error(err);
+        showGridMessage(
+            "Exam file has a syntax error",
+            `Check commas, quotes and brackets in <code>${escapeHTML(EXAMS_FILE)}</code>.<br>${escapeHTML(err.message)}`,
+            true
+        );
+        return;
+    }
+
+    if (!examDatabase.length) {
+        showGridMessage("No exams found", `Add at least one exam to <code>${escapeHTML(EXAMS_FILE)}</code>.`, true);
+        return;
+    }
+
+    renderHome();
+}
+
+async function loadExams() {
+    showGridMessage("Loading exams…", "", false);
+
+    try {
+        const res = await fetch(EXAMS_FILE + "?v=" + Date.now(), { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        applyExamText(await res.text());
+    } catch (err) {
+        console.error(err);
+        showGridMessage(
+            "Could not load the exam file",
+            `Make sure <code>${escapeHTML(EXAMS_FILE)}</code> is in the same folder as <code>index.html</code> and the site is opened through a web server
+             (hosting, GitHub Pages, or VS Code Live Server). Browsers block loading files when <code>index.html</code> is opened directly from disk.
+             <br>You can also pick the exam file manually:`,
+            true
+        );
+    }
+}
+
+/* =========================================================
+   5. HOME PAGE
+   ========================================================= */
+
+function renderHome() {
+    const grid = $("examGrid");
+    $("examCount").textContent = `${examDatabase.length} Exam${examDatabase.length === 1 ? "" : "s"}`;
+    grid.innerHTML = "";
+
+    examDatabase.forEach((exam, index) => {
+        const card = document.createElement("article");
+        card.className = "exam-card";
+        card.innerHTML = `
+            <div class="exam-icon">📚</div>
+            <h3>${escapeHTML(exam.title)}</h3>
+            <div class="exam-date">📅 ${escapeHTML(formatDate(exam.date))}</div>
+            <div class="exam-meta">
+                <div class="meta-item"><small>TOTAL QUESTIONS</small><strong>${exam.questions.length} MCQ</strong></div>
+                <div class="meta-item"><small>DURATION</small><strong>${exam.durationMinutes} Minutes</strong></div>
+                <div class="meta-item"><small>POSITIVE MARK</small><strong>+${exam.positiveMark}</strong></div>
+                <div class="meta-item"><small>NEGATIVE MARK</small><strong>-${exam.negativeMark}</strong></div>
+            </div>
+            <button class="start-btn" type="button">Start Examination →</button>`;
+        card.addEventListener("click", () => startExam(index));
+        grid.appendChild(card);
+    });
+}
+
+/* =========================================================
+   6. START EXAM
+   ========================================================= */
+
+function startExam(index) {
+    window.removeEventListener("beforeunload", handleBeforeUnload);
+
+    currentExam = examDatabase[index];
+    userAnswers = new Array(currentExam.questions.length).fill(null);
+    endTime = Date.now() + currentExam.durationMinutes * 60 * 1000;
+    submitted = false;
+    finalResult = null;
+
+    $("wrongFilter").checked = false;
+    $("skippedFilter").checked = false;
+
+    $("homePage").classList.add("hidden");
+    $("resultPage").classList.add("hidden");
+    $("examPage").classList.remove("hidden");
+
+    $("examTitle").textContent = currentExam.title;
+    $("examRules").textContent =
+        `+${currentExam.positiveMark} Correct | -${currentExam.negativeMark} Incorrect | ${currentExam.questions.length} Questions`;
+
+    renderQuestions();
+    updateProgress();
+    updateTimer();
+    window.scrollTo(0, 0);
+    startTimer();
+}
+
+/* =========================================================
+   7. RENDER QUESTIONS
+   ========================================================= */
+
+function renderQuestions() {
+    const container = $("questionsContainer");
+    container.innerHTML = "";
+
+    currentExam.questions.forEach((question, qi) => {
+        const card = document.createElement("div");
+        card.className = "question-card";
+        card.id = `question-${qi}`;
+        card.innerHTML = `
+            <div class="question-header"><span class="question-number">QUESTION ${qi + 1}</span></div>
+            <div class="question-text">${escapeHTML(question.question)}</div>
+            <div class="options-list">
+                ${question.options.map((option, oi) => `
+                    <button class="option-btn" data-question="${qi}" data-option="${oi}" type="button">
+                        <span class="option-letter">${optionLetters[oi]}</span>
+                        <span>${escapeHTML(option)}</span>
+                    </button>`).join("")}
+            </div>`;
+        container.appendChild(card);
+    });
+
+    container.querySelectorAll(".option-btn").forEach(btn => {
+        btn.addEventListener("click", () =>
+            selectAnswer(Number(btn.dataset.question), Number(btn.dataset.option)));
+    });
+}
+
+/* =========================================================
+   8. STRICT OMR SINGLE-CLICK LOCKING
+   ========================================================= */
+
+function selectAnswer(qi, oi) {
+    if (submitted || userAnswers[qi] !== null) return;
+
+    userAnswers[qi] = oi;
+
+    $(`question-${qi}`).querySelectorAll(".option-btn").forEach(btn => {
+        btn.disabled = true;
+        if (Number(btn.dataset.option) === oi) btn.classList.add("selected");
+    });
+
+    updateProgress();
+}
+
+function updateProgress() {
+    const answered = userAnswers.filter(a => a !== null).length;
+    const total = currentExam.questions.length;
+
+    $("progressText").textContent = `${answered} / ${total} Answered`;
+    $("progressFill").style.width = `${total ? (answered / total) * 100 : 0}%`;
+    $("submitInfo").textContent =
+        `${answered} answered | ${total - answered} remaining. Selected answers cannot be changed.`;
+}
+
+/* =========================================================
+   9. COUNTDOWN TIMER (based on real clock, so it stays
+      accurate even if the browser tab is in background)
+   ========================================================= */
+
+function getRemaining() {
+    return Math.max(0, Math.ceil((endTime - Date.now()) / 1000));
+}
+
+function startTimer() {
+    clearInterval(timerInterval);
+    timerInterval = setInterval(() => {
+        if (submitted) return clearInterval(timerInterval);
+        updateTimer();
+        if (getRemaining() <= 0) {
+            clearInterval(timerInterval);
+            submitExam(true);
+        }
+    }, 250);
+}
+
+function updateTimer() {
+    const s = getRemaining();
+    const timer = $("timer");
+    timer.textContent = String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+    timer.classList.toggle("warning", s <= 300);
+}
+
+/* =========================================================
+   10. SUBMIT EXAM
+   ========================================================= */
+
+function submitExam(autoSubmit = false) {
+    if (submitted) return;
+
+    if (!autoSubmit) {
+        const unanswered = userAnswers.filter(a => a === null).length;
+        const message = unanswered > 0
+            ? `You have ${unanswered} unanswered questions. Submit anyway?`
+            : "Are you sure you want to submit your examination?";
+        if (!confirm(message)) return;
+    }
+
+    submitted = true;
+    clearInterval(timerInterval);
+    window.addEventListener("beforeunload", handleBeforeUnload);
+
+    const correct = userAnswers.filter((a, i) => a === currentExam.questions[i].answer).length;
+    const incorrect = userAnswers.filter((a, i) => a !== null && a !== currentExam.questions[i].answer).length;
+    const skipped = userAnswers.filter(a => a === null).length;
+    const totalMark = correct * currentExam.positiveMark - incorrect * currentExam.negativeMark;
+
+    finalResult = {
+        total: currentExam.questions.length,
+        correct, incorrect, skipped,
+        totalMark: Number(totalMark.toFixed(2))
+    };
+
+    showResults(autoSubmit);
+}
+
+function handleBeforeUnload(event) {
+    if (submitted) {
+        event.preventDefault();
+        event.returnValue = "";
+    }
+}
+
+/* =========================================================
+   11. SHOW RESULTS
+   ========================================================= */
+
+function showResults(autoSubmit) {
+    $("examPage").classList.add("hidden");
+    $("resultPage").classList.remove("hidden");
+
+    $("resultExamName").textContent = currentExam.title;
+    $("resultExamDate").textContent =
+        `Exam Date: ${formatDate(currentExam.date)} | +${currentExam.positiveMark} / -${currentExam.negativeMark}`;
+    $("resultStatus").textContent = autoSubmit ? "AUTO SUBMITTED" : "EXAM COMPLETED";
+
+    $("totalStat").textContent = finalResult.total;
+    $("correctStat").textContent = finalResult.correct;
+    $("incorrectStat").textContent = finalResult.incorrect;
+    $("skippedStat").textContent = finalResult.skipped;
+    $("markStat").textContent = formatMark(finalResult.totalMark);
+
+    filterResults("all");
+    window.scrollTo(0, 0);
+}
+
+/* =========================================================
+   12. FILTERS (result cards + checkboxes)
+   ========================================================= */
+
+function filterResults(filter) {
+    if (!submitted) return;
+
+    document.querySelectorAll(".result-stat[data-filter]").forEach(btn =>
+        btn.classList.toggle("active", btn.dataset.filter === filter));
+
+    $("wrongFilter").checked = filter === "incorrect";
+    $("skippedFilter").checked = filter === "skipped";
+
+    filterReview(filter === "correct" ? "correct" : undefined);
+}
+
+function filterReview(forcedFilter) {
+    if (!submitted) return;
+
+    const showWrong = $("wrongFilter").checked;
+    const showSkipped = $("skippedFilter").checked;
+    const container = $("reviewContainer");
+
+    let selected = "all";
+    if (forcedFilter === "correct") selected = "correct";
+    else if (showWrong && showSkipped) selected = "mixed";
+    else if (showWrong) selected = "incorrect";
+    else if (showSkipped) selected = "skipped";
+
+    // Keep the top summary buttons in sync with the checkboxes.
+    document.querySelectorAll(".result-stat[data-filter]").forEach(btn =>
+        btn.classList.toggle("active", btn.dataset.filter === (selected === "mixed" ? "" : selected)));
+
+    const labels = {
+        all: "ALL QUESTIONS",
+        correct: "CORRECT ANSWERS",
+        incorrect: "INCORRECT QUESTIONS",
+        skipped: "SKIPPED QUESTIONS",
+        mixed: "INCORRECT + SKIPPED"
+    };
+    $("filterLabel").textContent = labels[selected];
+
+    const items = currentExam.questions
+        .map((question, index) => {
+            const userAnswer = userAnswers[index];
+            const status = userAnswer === null ? "skipped"
+                : userAnswer === question.answer ? "correct" : "incorrect";
+            return { question, index, userAnswer, status };
+        })
+        .filter(item => {
+            if (selected === "all") return true;
+            if (selected === "mixed") return item.status !== "correct";
+            return item.status === selected;
+        });
+
+    container.innerHTML = "";
+
+    if (!items.length) {
+        container.innerHTML = `<div class="empty-state"><div style="font-size:30px;margin-bottom:12px">📋</div>No questions found in this category.</div>`;
+        return;
+    }
+
+    const statusInfo = {
+        correct: ["✓ Correct Answer", "correct"],
+        incorrect: ["✗ Incorrect Answer", "incorrect"],
+        skipped: ["○ Skipped Question", "skipped"]
+    };
+
+    items.forEach(({ question, index, userAnswer, status }) => {
+        const [statusText, statusClass] = statusInfo[status];
+        const card = document.createElement("div");
+        card.className = "review-card";
+
+        card.innerHTML = `
+            <div class="question-header">
+                <span class="question-number">QUESTION ${index + 1}</span>
+                <span class="answer-status ${statusClass}">${statusText}</span>
+            </div>
+            <div class="review-question">${escapeHTML(question.question)}</div>
+            <div class="review-options">
+                ${question.options.map((option, oi) => {
+                    const isCorrect = oi === question.answer;
+                    const isWrong = userAnswer === oi && !isCorrect;
+                    const cls = isCorrect ? "correct-answer" : isWrong ? "wrong-answer" : "";
+                    return `
+                        <div class="review-option ${cls}">
+                            <span class="option-letter">${optionLetters[oi]}</span>
+                            <span>${escapeHTML(option)}${isCorrect ? " ✓" : ""}${isWrong ? " ✗" : ""}</span>
+                        </div>`;
+                }).join("")}
+            </div>
+            <div class="answer-status ${statusClass}">
+                Your answer: ${status === "skipped" ? "Not Answered" : optionLetters[userAnswer]} | Correct answer: ${optionLetters[question.answer]}
+            </div>`;
+        container.appendChild(card);
+    });
+}
+
+/* =========================================================
+   13. BACK TO HOME
+   ========================================================= */
+
+function backToHome() {
+    if (submitted && !confirm("Are you sure you want to go back to Home? Your exam result will be lost.")) return;
+
+    clearInterval(timerInterval);
+    window.removeEventListener("beforeunload", handleBeforeUnload);
+
+    currentExam = null;
+    userAnswers = [];
+    submitted = false;
+    finalResult = null;
+
+    $("resultPage").classList.add("hidden");
+    $("examPage").classList.add("hidden");
+    $("homePage").classList.remove("hidden");
+    window.scrollTo(0, 0);
+}
+
+/* =========================================================
+   14. INITIALIZE
+   ========================================================= */
+
+loadExams();
+</script>
+</body>
+</html>

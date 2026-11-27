@@ -1,0 +1,411 @@
+[
+    {
+      "title": "বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ (পদের নাম: সিনিয়র অফিসার)",
+      "date": "27 November 2026",
+      "durationMinutes": 50,
+      "positiveMark": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "question": "'গির্জা' কোন ভাষার অন্তর্গত শব্দ?",
+          "options": ["ওলন্দাজ", "ফারসি", "পর্তুগিজ", "পাঞ্জাবি"],
+          "answer": 2
+        },
+        {
+          "question": "'আমার জ্বর জ্বর লাগছে'- জ্বর জ্বর শব্দ দুটি অবিকৃতভাবে উচ্চারিত হওয়াকে বলে-",
+          "options": ["শব্দদ্বিত্ব", "সমার্থক শব্দ", "যুগ্ম শব্দ", "দ্বিরুক্ত শব্দ"],
+          "answer": 3
+        },
+        {
+          "question": "'অভিরাম' শব্দের অর্থ কি?",
+          "options": ["সুন্দর", "বালিশ", "বিরামহীন", "চলন"],
+          "answer": 0
+        },
+        {
+          "question": "নিচের কোনটি যৌগিক কালের উদাহরণ নয়?",
+          "options": ["করেছি", "করছিলাম", "করছি", "করব"],
+          "answer": 3
+        },
+        {
+          "question": "কোন শব্দটি শুদ্ধ বানানে লেখা হয়েছে?",
+          "options": ["শূণ্য", "ভূবন", "ত্রিভুজ", "পূন্য"],
+          "answer": 2
+        },
+        {
+          "question": "কে বাংলা ভাষার কবি নন?",
+          "options": ["জয়দেব", "জ্ঞানদাস", "মুকুন্দরাম", "চণ্ডীদাস"],
+          "answer": 0
+        },
+        {
+          "question": "কোন ধরনের কাব্যকে জঙ্গনামা বলা হয়?",
+          "options": ["নীতিকাব্য", "প্রণয় কাব্য", "শোকগাথা", "যুদ্ধ কাব্য"],
+          "answer": 3
+        },
+        {
+          "question": "'সোনাভান' কাব্যগ্রন্থটির রচয়িতা কে?",
+          "options": ["শাহ্ মুহাম্মদ গরীবুল্লাহ", "মীর মোহাম্মদ আলী", "আলাওল", "সৈয়দ হামজা"],
+          "answer": 0
+        },
+        {
+          "question": "'মোস্তফা চরিত' গ্রন্থের রচয়িতা কে?",
+          "options": ["মোহাম্মদ বরকত উল্লাহ", "মওলানা আকরম খাঁ", "মুহাম্মদ আব্দুল হাই", "ড. মুহম্মদ শহীদুল্লাহ"],
+          "answer": 1
+        },
+        {
+          "question": "অমিয় চক্রবর্তী কোন দশকের কবি?",
+          "options": ["ষাটের", "পঞ্চাশের", "চল্লিশের", "ত্রিশের"],
+          "answer": 3
+        },
+        {
+          "question": "'নয়া সড়ক' একটি-",
+          "options": ["উপন্যাস", "ছোট গল্প", "কবিতা", "পত্রিকা"],
+          "answer": 0
+        },
+        {
+          "question": "'পথের দাবী' উপন্যাসের রচয়িতা-",
+          "options": ["বঙ্কিমচন্দ্র চট্টোপাধ্যায়", "শরৎচন্দ্র চট্টোপাধ্যায়", "বিভূতিভূষণ বন্দ্যোপাধ্যায়", "কাজী ইমদাদুল হক"],
+          "answer": 1
+        },
+        {
+          "question": "'ঠকচাচা' চরিত্রটি কোন উপন্যাসের?",
+          "options": ["আলালের ঘরের দুলাল", "বুড়ো শালিকের ঘাঁড়ে রোঁ", "হুতোম প্যাঁচার নক্সা", "সধবার একাদশী"],
+          "answer": 0
+        },
+        {
+          "question": "জাতীয় কবি কাজী নজরুল ইসলামকে রাষ্ট্রীয়ভাবে কোন পুরস্কার প্রদান করা হয়?",
+          "options": ["একুশে পদক", "স্বাধীনতা পুরস্কার", "জাতীয় চলচ্চিত্র পুরস্কার", "বাংলা একাডেমী পদক"],
+          "answer": 0
+        },
+        {
+          "question": "'বিদ্যাপতি' কোন রাজসভার কবি ছিলেন?",
+          "options": ["রোসাঙ্গ", "মিথিলা", "কৃষ্ণনগর", "বিক্রমপুর"],
+          "answer": 1
+        },
+        {
+          "question": "'গিন্নি' কোন শ্রেণির শব্দ?",
+          "options": ["দেশী", "বিদেশী", "অর্ধ-তৎসম", "তদ্ভব"],
+          "answer": 2
+        },
+        {
+          "question": "'জিজীবিষা' শব্দটি দিয়ে বোঝায়-",
+          "options": ["হত্যার ইচ্ছা", "জয়ের ইচ্ছা", "বেঁচে থাকার ইচ্ছা", "শোনার ইচ্ছা"],
+          "answer": 2
+        },
+        {
+          "question": "অন্যের রচনা থেকে চুরি করাকে বলা হয়-",
+          "options": ["জলৌকাবৃত্তি", "পতঙ্গবৃত্তি", "কুম্ভিলকবৃত্তি", "বেতসবৃত্তি"],
+          "answer": 2
+        },
+        {
+          "question": "'সর্বাঙ্গীন' শব্দের সঠিক প্রকৃতি-প্রত্যয়-",
+          "options": ["সর্বাঙ্গ+ঈন", "সর্ব+অঙ্গীন", "সর্বঙ্গ+ঈন", "সর্বাঙ্গীন"],
+          "answer": 0
+        },
+        {
+          "question": "উল্লিখিত কোন রচনাটি পুঁথি সাহিত্যের অন্তর্গত নয়?",
+          "options": ["ইউসুফ জুলেখা", "ময়মনসিংহ গীতিকা", "লাইলী মজনু", "পদ্মাবতী"],
+          "answer": 1
+        },
+        {
+          "question": "'A speech full of many words' is:",
+          "options": ["a large speech", "an ornamental speech", "maiden speech", "a verbose speech"],
+          "answer": 3
+        },
+        {
+          "question": "'To be, or not to be, that is the question'- is a famous dialogue from:",
+          "options": ["Othello", "Hamlet", "Romeo & Juliet", "Macbeth"],
+          "answer": 1
+        },
+        {
+          "question": "'Dengue' is a-",
+          "options": ["English word", "Greek word", "Arabic word", "Spanish word"],
+          "answer": 3
+        },
+        {
+          "question": "'Broken reed' means-",
+          "options": ["unreliable person", "broken person", "broken book", "an idle man"],
+          "answer": 0
+        },
+        {
+          "question": "Cricket enjoys a huge _____ in Bangladesh.",
+          "options": ["follow out", "full out", "follow", "following"],
+          "answer": 3
+        },
+        {
+          "question": "Choose the correct one-",
+          "options": ["Mispel", "Misspell", "Mispell", "Misspel"],
+          "answer": 1
+        },
+        {
+          "question": "'Maiden speech' means-",
+          "options": ["Late speech", "Early speech", "Final speech", "First speech"],
+          "answer": 3
+        },
+        {
+          "question": "Which one of the following is a common gender?",
+          "options": ["king", "Sovereign", "Emperor", "queen"],
+          "answer": 1
+        },
+        {
+          "question": "The synonym of 'altitude' is-",
+          "options": ["Height", "Width", "Length", "Depth"],
+          "answer": 0
+        },
+        {
+          "question": "Which one is a correct sentence?",
+          "options": ["The doctor found my pulse.", "The doctor took my pulse.", "The doctor examined my pulse.", "The doctor saw my pulse."],
+          "answer": 1
+        },
+        {
+          "question": "The synonym of ENIGMA is-",
+          "options": ["Obstruction", "Nonsense", "Flaw", "Puzzle"],
+          "answer": 3
+        },
+        {
+          "question": "Feminine gender of 'Poet' is-",
+          "options": ["Poetress", "Poetess", "Lady Poet", "Women Poet"],
+          "answer": 1
+        },
+        {
+          "question": "Rahim's speech pointed _____ some of our defects.",
+          "options": ["To", "Towards", "On", "At"],
+          "answer": 0
+        },
+        {
+          "question": "Choose the correct form (Passive) of- \"Who will do the work?\"",
+          "options": ["Who will be done the work?", "Who will done the work?", "By whom will the work be done?", "Whom will the work be done?"],
+          "answer": 2
+        },
+        {
+          "question": "Find out the correct translation: সকাল থেকে গুড়ি গুড়ি বৃষ্টি হচ্ছে।",
+          "options": ["It is raining from morning.", "It has been raining from morning.", "It has been drizzling since morning.", "It is drizzling since morning."],
+          "answer": 2
+        },
+        {
+          "question": "'Equivocation' means:",
+          "options": ["A true statement.", "Equal opportunity to get a job.", "Free expression of opinions", "Two contrary things in the same statement."],
+          "answer": 3
+        },
+        {
+          "question": "Which one is a correct indirect narration?",
+          "options": ["You told me that you would be careful.", "You said to me that you have been careful.", "You told me that you will be careful.", "You said to me that you are careful."],
+          "answer": 0
+        },
+        {
+          "question": "Which is the singular number?",
+          "options": ["agenda", "Media", "Hypothesis", "Syllabi"],
+          "answer": 2
+        },
+        {
+          "question": "Go and catch the falling star: Here the 'falling' is:",
+          "options": ["an adverb", "a preposition", "an adjective", "a verb"],
+          "answer": 2
+        },
+        {
+          "question": "If I were you, I (handle) the situation more carefully- which of the following verb forms best completes the above sentence?",
+          "options": ["Would handle", "Will handle", "handle", "Would have handled"],
+          "answer": 0
+        },
+        {
+          "question": "একটি অষ্টভুজের অন্তঃস্থ কোণগুলোর সমষ্টি কত?",
+          "options": ["৫৪০°", "৭২০°", "৯০০°", "১০৮০°"],
+          "answer": 3
+        },
+        {
+          "question": "দুটি সংখ্যার অনুপাত ৫ : ৬। এদের ল.সা.গু ১২০ হলে গ.সা.গু কত হবে?",
+          "options": ["৪", "৬", "৮", "১২"],
+          "answer": 0
+        },
+        {
+          "question": "1/√2, 1, √2, ... ধারাটির ১০তম পদ কত?",
+          "options": ["4", "8", "16", "8√2"],
+          "answer": 2
+        },
+        {
+          "question": "a - √2 = 1 হলে a - 1/a এর মান কত?",
+          "options": ["7", "7√2", "8", "8√2"],
+          "answer": 3
+        },
+        {
+          "question": "log_x(1/16) = -4/3 হলে x এর মান কত?",
+          "options": ["2", "4", "4√2", "8"],
+          "answer": 3
+        },
+        {
+          "question": "a + b + c = 0 হলে (a² + b² + c²) / (b² - ac) এর মান কত?",
+          "options": ["1", "2", "0", "4"],
+          "answer": 1
+        },
+        {
+          "question": "x + 1/x = 2 হলে x⁴ + 1/x⁴ এর মান কত?",
+          "options": ["0", "1", "2", "-2"],
+          "answer": 2
+        },
+        {
+          "question": "একটি আয়তক্ষেত্রের দৈর্ঘ্য 20% বৃদ্ধি এবং প্রস্থ 20% হ্রাস করলে এর ক্ষেত্রফল কত শতাংশ হ্রাস বা বৃদ্ধি পাবে?",
+          "options": ["2% বৃদ্ধি", "2% হ্রাস", "4% হ্রাস", "4% বৃদ্ধি"],
+          "answer": 2
+        },
+        {
+          "question": "১০০ টাকায় ১০টি ডিম কিনে ১০০ টাকায় ৮টি ডিম বিক্রয় করলে শতকরা কত লাভ বা ক্ষতি হবে?",
+          "options": ["১০%", "১৫%", "২০%", "২৫%"],
+          "answer": 3
+        },
+        {
+          "question": "একটি দ্রব্যের ক্রয়মূল্য এর বিক্রয়মূল্যের ৪/৫ অংশ। তাহলে শতকরা লাভের হার কত হবে?",
+          "options": ["১০%", "২৫%", "৩০%", "৪০%"],
+          "answer": 1
+        },
+        {
+          "question": "দুটি ক্রমিক জোড়/বিজোড় পূর্ণসংখ্যার বর্গের অন্তর 312 হলে সংখ্যা দুটি কত?",
+          "options": ["72, 74", "81, 83", "68, 70", "77, 79"],
+          "answer": 3
+        },
+        {
+          "question": "1/a + 1/b + 1/c = 0.125 হলে এবং a < b < c ও a, b, c ধনাত্মক পূর্ণসংখ্যা হলে a, b ও c এর মান কত?",
+          "options": ["25, 50, 100", "10, 20, 50", "10, 50, 100", "10, 50, 200"],
+          "answer": 3
+        },
+        {
+          "question": "নিচের কোনটি সবচেয়ে বড়?",
+          "options": ["1/√2", "√2", "√3/2", "2/3"],
+          "answer": 1
+        },
+        {
+          "question": "নিচের কোনটি সবচেয়ে বড়?",
+          "options": ["০.৩", "√০.৩", "১/৩", "২/৫"],
+          "answer": 1
+        },
+        {
+          "question": "ঘড়িতে ৯ টা ৩০ মিনিট বাজলে ঘণ্টার কাঁটা ও মিনিটের কাঁটার অন্তর্বর্তী কোণ কত হবে?",
+          "options": ["৬০ ডিগ্রি", "৪৫ ডিগ্রি", "১০০ ডিগ্রি", "১০৫ ডিগ্রি"],
+          "answer": 3
+        },
+        {
+          "question": "a^(2x) = b, b^(2y) = c এবং c^(2z) = a হলে xyz এর মান কত?",
+          "options": ["1/8", "8", "1/2", "2"],
+          "answer": 0
+        },
+        {
+          "question": "একটি সমবাহু ত্রিভুজের বাহু 12 সে.মি. হলে ত্রিভুজের ক্ষেত্রফল কত হবে?",
+          "options": ["72 বর্গ সে.মি.", "144 বর্গ সে.মি.", "36 বর্গ সে.মি.", "36√3 বর্গ সে.মি."],
+          "answer": 3
+        },
+        {
+          "question": "একটি কোণ তার সম্পূরক কোণের এক-পঞ্চমাংশ হলে কোণটির মান কত?",
+          "options": ["২৫°", "৩০°", "৪৫°", "৬০°"],
+          "answer": 1
+        },
+        {
+          "question": "একটি ক্লাসের ২৫ জন ছাত্রের মধ্যে ১৫ জন ফুটবল খেলে, ১২ জন ক্রিকেট খেলে এবং ৫ জন কোনটিই খেলে না। কতজন দুটি খেলাই খেলে?",
+          "options": ["২ জন", "৪ জন", "৫ জন", "৭ জন"],
+          "answer": 3
+        },
+        {
+          "question": "Secθ + tanθ = 3/2 হলে Secθ - tanθ এর মান কত?",
+          "options": ["3/2", "1/2", "3/4", "2/3"],
+          "answer": 3
+        },
+        {
+          "question": "আন্তর্জাতিক প্রবীণ দিবস কোনটি?",
+          "options": ["১৩ সেপ্টেম্বর", "১ অক্টোবর", "১ নভেম্বর", "১৩ ডিসেম্বর"],
+          "answer": 1
+        },
+        {
+          "question": "১২-১৩ সেপ্টেম্বর নয়াদিল্লিতে ব্রিকসের কততম শীর্ষ সম্মেলন অনুষ্ঠিত হয়?",
+          "options": ["১৩তম", "১৭তম", "১৮তম", "১৯তম"],
+          "answer": 2
+        },
+        {
+          "question": "'মক্কা প্রতিরক্ষা জোট' সদর দপ্তর কোন শহরে স্থাপিত হয়?",
+          "options": ["মক্কা", "রিয়াদ", "ইসলামাবাদ", "ইস্তাম্বুল"],
+          "answer": 1
+        },
+        {
+          "question": "শিল্প বিপ্লব প্রথম কোন দেশে শুরু হয়?",
+          "options": ["ইতালি", "ব্রিটেন", "ফ্রান্স", "জার্মানি"],
+          "answer": 1
+        },
+        {
+          "question": "বিশ্বের কোন দেশে সর্বাধিক দরিদ্র মানুষ বাস করে?",
+          "options": ["বাংলাদেশ", "উগান্ডা", "চাদ", "ভারত"],
+          "answer": 3
+        },
+        {
+          "question": "মালদ্বীপের ভাষার নাম কী?",
+          "options": ["উর্দু", "হিন্দি", "দিভেহি", "মালয়"],
+          "answer": 2
+        },
+        {
+          "question": "বিশ্ব ঐতিহ্য এলাকা ঘোষণা করে?",
+          "options": ["ইউনেস্কো", "ইউনিসেফ", "ইউনিডো", "জাতিসংঘ"],
+          "answer": 0
+        },
+        {
+          "question": "ম্যাকাউ চীনের নিকট হস্তান্তর করা হয়-",
+          "options": ["১৯৯৭ সালে", "১৯৯৯ সালে", "২০০০ সালে", "২০০১ সালে"],
+          "answer": 1
+        },
+        {
+          "question": "জীবজগতের জন্য সবচেয়ে ক্ষতিকর রশ্মি কোনটি?",
+          "options": ["রঞ্জন রশ্মি", "অতিবেগুনি রশ্মি", "গামা রশ্মি", "অবলোহিত রশ্মি"],
+          "answer": 2
+        },
+        {
+          "question": "বরফ পানিতে ভাসে কারণ বরফের তুলনায় পানির ঘনত্ব-",
+          "options": ["কম", "বেশি", "সমান", "সম্পর্ক নেই"],
+          "answer": 1
+        },
+        {
+          "question": "বাংলাদেশের সর্ববৃহৎ সৌরবিদ্যুৎ কেন্দ্র কোথায় স্থাপিত হতে যাচ্ছে?",
+          "options": ["তারাকান্দা, ময়মনসিংহ", "বেড়া, পাবনা", "রামপাল, বাগেরহাট", "মিরসরাই, চট্টগ্রাম"],
+          "answer": 2
+        },
+        {
+          "question": "১৫তম সাফ চ্যাম্পিয়নশিপের আয়োজক দেশ কোনটি?",
+          "options": ["ভুটান", "মালদ্বীপ", "নেপাল", "বাংলাদেশ"],
+          "answer": 3
+        },
+        {
+          "question": "ঋণগ্রস্ত দেশের তালিকায় বাংলাদেশের অবস্থান বিশ্বে কততম?",
+          "options": ["৪৫তম", "২৫তম", "৫৫তম", "৬৫তম"],
+          "answer": 0
+        },
+        {
+          "question": "দেশের প্রথম পারমাণবিক বিদ্যুৎ কেন্দ্র রূপপুরের নিয়ন্ত্রিত পারমাণবিক শৃঙ্খল বিক্রিয়া সফলভাবে ঘটানো হয় কবে?",
+          "options": ["১১ ফেব্রুয়ারি, ২০২৬", "১১ অক্টোবর, ২০২৬", "১১ জুন, ২০২৬", "১১ জুলাই, ২০২৬"],
+          "answer": 1
+        },
+        {
+          "question": "কোন বাংলাদেশী ২০২৬ সালে 'হিলারী রডহ্যাম ক্লিনটন অ্যাওয়ার্ড'-এ ভূষিত হয়েছেন?",
+          "options": ["ড. খলিলুর রহমান", "ড. মুহাম্মদ ইউনূস", "ড. আবিদুর রহমান", "ড. আহসান হাবীব"],
+          "answer": 1
+        },
+        {
+          "question": "২০৩০ সালের মধ্যে ছাদভিত্তিক সৌরবিদ্যুৎ প্রকল্পসমূহ থেকে কত মেগাওয়াট বিদ্যুৎ উৎপাদনের লক্ষ্যমাত্রা নির্ধারণ করা হয়েছে?",
+          "options": ["৫৫০০", "৪৫০০", "৬৫০০", "৩৫০০"],
+          "answer": 0
+        },
+        {
+          "question": "জাতীয় সংসদে ২০২৬ সালে সর্বশেষ কততম বাজেট পাশ হয়?",
+          "options": ["৫৪তম", "৫৫তম", "৫৬তম", "৫৭তম"],
+          "answer": 1
+        },
+        {
+          "question": "রোহিঙ্গা গণহত্যা ইস্যুতে কোন দেশ মিয়ানমারের বিরুদ্ধে আন্তর্জাতিক আদালতে (ICJ) মামলা করে?",
+          "options": ["আর্জেন্টিনা", "দক্ষিণ আফ্রিকা", "ওমান", "গাম্বিয়া"],
+          "answer": 3
+        },
+        {
+          "question": "বাংলাদেশের বৃহত্তম নদীবন্দর কোনটি?",
+          "options": ["মুন্সিগঞ্জ নদীবন্দর", "খুলনা নদীবন্দর", "নারায়ণগঞ্জ নদীবন্দর", "চাঁদপুর নদীবন্দর"],
+          "answer": 2
+        },
+        {
+          "question": "'বাংলাদেশ ডেল্টাপ্লান ২১০০' বাস্তবায়নে কোন দেশ কারিগরি সহায়তা প্রদান করছে?",
+          "options": ["নেদারল্যান্ড", "আইসল্যান্ড", "ডেনমার্ক", "ইতালি"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
